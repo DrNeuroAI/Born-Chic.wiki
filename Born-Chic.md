@@ -8,7 +8,7 @@ Born-Chic
 #### 팀원
 2016722030 김병민 (byoungmin251@naver.com) - 물품 상세 페이지, 물품 관리 페이지, 물품 리스트 페이지
 
-2016722091 최재혁 (cjaeh9770@naver.com) - 로그인/회원가입 페이지, 회원 관리 페이지 및 UI front 담당
+2016722091 최재혁 (cjaeh9770@naver.com) - 로그인/회원가입 페이지, 회원 관리 페이지 및 UI front-end 담당
 
 ***
 ## Environment
