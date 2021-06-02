@@ -15,6 +15,7 @@ Born-Chic
 * Node.js express
 * jquery 3.3.1
 * Bootstrap 4.1.3
+* MySQL
 
 ***
 ## 목표
